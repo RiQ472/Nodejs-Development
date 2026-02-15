@@ -39,5 +39,35 @@ function plus1(x){
 console.log(plus1(y))
 
 //Methods
+function consolePrint(prt){
+console.log(prt)
+};
 
+var a= []
+a.push(1,2,3)
+a.reverse()
+var points = [
+    {x:0 , y:0},
+    {x:1, y:1}
+]
+points.dist=function(){
+    var p1 =this[0]
+    var p2 = this[1]
+    var a = p2.x-p1.x
+    var b = p2.y-p1.y
+    consolePrint(a)
+    consolePrint(b)
+    return Math.sqrt(a*a+b*b);
+};
+consolePrint(points.dist())
 
+//Control Structure Statements
+function factorial(n){
+    var product = 1 
+    while(n>1){
+        product*=n;
+        n--;
+    }
+    return product;
+}
+consolePrint(factorial(4));
